@@ -1,6 +1,6 @@
 {{- $git_name := promptStringOnce . "name" "Enter git user name" -}}
 {{- $git_email := promptStringOnce . "email" "Enter git user email address" -}}
-{{- $ghq_root := promptStringOnce . "~/Repositories" "Enter ghq root path" -}}
+{{- $ghq_root := promptStringOnce . "ghq_root" "Enter ghq root path" "~/Repositories" -}}
 
 [data.git]
 name = {{ $git_name | quote }}
