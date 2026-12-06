@@ -4,7 +4,7 @@ onboarding = false
 prefix = "ctrl+a"
 
 [theme]
-ame = "terminal"
+name = "terminal"
 auto_switch = true
 
 [ui]
